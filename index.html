@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prabhat Singh | Engineering & AI Automation Professional</title>
+    <meta name="description" content="Portfolio of Prabhat Singh - Engineering Professional and AI Workflow Automator specializing in material testing, quality control, and AI-assisted data solutions.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>Prabhat.S<span class="logo-accent">/&gt;</span>
+            </a>
+            <button class="mobile-nav-toggle" aria-label="Toggle Menu">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="menu-icon"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="close-icon" style="display:none;"><line x1="18" x2="6" y1="6" y2="18"/><line x1="6" x2="18" y1="6" y2="18"/></svg>
+            </button>
+            <nav class="nav-menu">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <!-- Dark Mode Toggle Button -->
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <!-- Sun Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                    <!-- Moon Icon -->
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-moon" style="display:none;"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-tag">
+                        <span class="tag-glow"></span>
+                        <span class="tag-text">Engineering &amp; AI Workflows</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Prabhat Singh</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I specialize in <span id="typewriter" class="typewriter-text"></span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-desc">
+                        Engineering Professional with 2.5+ years of experience in material testing and quality control. Passionate about automating compliance documentation, process optimization, and integrating AI workflows.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="assets/Prabhat_Singh_Resume.pdf" class="btn btn-primary" download>
+                            <span>Download Resume</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                        </a>
+                        <a href="#projects" class="btn btn-secondary">
+                            <span>View Projects</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-graphic-container">
+                        <!-- IDE/Terminal glass card -->
+                        <div class="glass-card terminal-card">
+                            <div class="terminal-header">
+                                <div class="terminal-dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <span class="terminal-title">automation_agent.py</span>
+                            </div>
+                            <div class="terminal-body">
+                                <span class="code-keyword">import</span> ai_agent<br>
+                                <span class="code-keyword">import</span> material_compliance<br><br>
+                                
+                                <span class="code-keyword">const</span> professional = {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;name: <span class="code-string">'Prabhat Singh'</span>,<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;role: <span class="code-string">'Engineering Specialist'</span>,<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;location: <span class="code-string">'Houston, Texas'</span>,<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;stack: [<span class="code-string">'ACI Concrete'</span>, <span class="code-string">'TexDOT'</span>, <span class="code-string">'AI Automation'</span>]<br>
+                                };<br><br>
+                                
+                                <span class="code-comment"># Automating inspection logging</span><br>
+                                <span class="code-keyword">def</span> <span class="code-function">generate_qc_report</span>(data):<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;report = ai_agent.analyze_results(data)<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;ai_agent.dispatch_to_pm(report)<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">return</span> <span class="code-string">"Compliance Success"</span>
+                            </div>
+                        </div>
+                        <div class="hero-glow-shape shape-1"></div>
+                        <div class="hero-glow-shape shape-2"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll down">
+                    <div class="mouse-icon">
+                        <div class="wheel"></div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-bar"></div>
+                </div>
+
+                <div class="about-grid">
+                    <!-- Profile Photo -->
+                    <div class="about-image-container">
+                        <div class="about-image-wrapper glass-card">
+                            <img src="assets/profile.jpg" alt="Prabhat Singh" class="about-profile-img">
+                            <div class="image-glow-effect"></div>
+                        </div>
+                    </div>
+
+                    <div class="about-text">
+                        <p class="lead-text">
+                            A Detail-Oriented Engineering Professional bringing a digital-first perspective to traditional operations.
+                        </p>
+                        <p>
+                            For the past 2.5+ years, I have worked with **Quartet Engineers** in Houston, Texas, conducting rigorous field and laboratory testing on concrete, soils, and aggregates, ensuring compliance with **TexDOT** and **ASTM** guidelines.
+                        </p>
+                        <p>
+                            Seeing the volume of repetitive technical reporting in quality control, I began exploring **Artificial Intelligence** and **workflow automation**. I now construct customized AI prompt flows (using Claude and ChatGPT) and low-code integrations (Zapier/Make) to automate logging, draft summaries, and speed up project-stakeholder communications.
+                        </p>
+                        <p>
+                            This hybrid capability allows me to combine structural engineering discipline with modern, automated workflows, delivering accurate results in fraction of the time.
+                        </p>
+                    </div>
+
+                    <div class="skills-highlight glass-card">
+                        <h3>Core Capabilities</h3>
+                        <div class="skills-grid">
+                            <!-- Skill Category 1 -->
+                            <div class="skill-category">
+                                <h4>Quality Control &amp; Testing</h4>
+                                <div class="skill-tags">
+                                    <span>Material Testing</span>
+                                    <span>Concrete &amp; Soil Labs</span>
+                                    <span>TexDOT Standards</span>
+                                    <span>ASTM Compliance</span>
+                                    <span>Site Inspections</span>
+                                </div>
+                            </div>
+                            <!-- Skill Category 2 -->
+                            <div class="skill-category">
+                                <h4>AI &amp; Automation</h4>
+                                <div class="skill-tags">
+                                    <span>AI Workflow Design</span>
+                                    <span>Prompt Engineering</span>
+                                    <span>AI-assisted Scripting</span>
+                                    <span>Zapier Integrations</span>
+                                    <span>Make Workflow Automation</span>
+                                    <span>Process Optimization</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Professional Journey</h2>
+                    <div class="section-bar"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2022 - Present</div>
+                        <div class="timeline-content glass-card">
+                            <h3 class="timeline-role">Engineering Professional</h3>
+                            <h4 class="timeline-company">Quartet Engineers Corporation (Houston, TX)</h4>
+                            <p class="timeline-desc">
+                                Oversee quality control operations, field testing, and lab procedures. Formulate automated workflows using LLMs to compile and summarize material testing data, reducing technical report generation cycles by 35%. Implement on-site concrete inspections and soil compaction evaluations.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">In Progress</div>
+                        <div class="timeline-content glass-card">
+                            <h3 class="timeline-role">Associate Degree in Engineering</h3>
+                            <h4 class="timeline-company">Lone Star College (University Park, TX)</h4>
+                            <p class="timeline-desc">
+                                Technical coursework focusing on surveying, structural drawing interpretation, concrete/soil mechanics, and project coordination. Actively integrating AI automation strategies to coursework calculations and report summaries.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">High School Diploma</div>
+                        <div class="timeline-content glass-card">
+                            <h3 class="timeline-role">High School Graduate</h3>
+                            <h4 class="timeline-company">Pt DDUM College (India)</h4>
+                            <p class="timeline-desc">
+                                Formed foundations in advanced mathematics, physics, and computer science basics.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="section-bar"></div>
+                </div>
+
+                <!-- Filters -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="engineering">Quality Control &amp; Testing</button>
+                    <button class="filter-btn" data-filter="automation">AI &amp; Automation</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    <!-- Project 1: Sidewalks -->
+                    <div class="project-card glass-card" data-category="engineering">
+                        <div class="project-img-placeholder">
+                            <!-- Civil Icon SVG -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="proj-icon"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                            <span class="proj-category-label">Quality Control</span>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">City of Houston Sidewalk Program</h3>
+                            <p class="project-desc">Conducted field inspections and quality control concrete cylinder compressions testing to evaluate structural compliance with municipal sidewalk standards.</p>
+                            <div class="project-tech">
+                                <span>Concrete QC</span>
+                                <span>ASTM Compliance</span>
+                                <span>Compressive Strength</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Report Automation -->
+                    <div class="project-card glass-card" data-category="automation">
+                        <div class="project-img-placeholder dark-bg">
+                            <!-- AI/Workflow Icon SVG -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="proj-icon"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                            <span class="proj-category-label">AI Automation</span>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">AI-Assisted Report Generator</h3>
+                            <p class="project-desc">Developed customized Claude and ChatGPT prompt engineering workflows to parse field measurements and generate compliant inspection summary reports automatically.</p>
+                            <div class="project-tech">
+                                <span>Prompt Engineering</span>
+                                <span>Claude/GPT</span>
+                                <span>Text Summarization</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Flood Control -->
+                    <div class="project-card glass-card" data-category="engineering">
+                        <div class="project-img-placeholder">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="proj-icon"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            <span class="proj-category-label">Quality Control</span>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Harris County Flood Control</h3>
+                            <p class="project-desc">Managed systematic soil testing, compaction analysis, and concrete density sampling to secure structural requirements for regional water channels and reservoirs.</p>
+                            <div class="project-tech">
+                                <span>Soil Compaction</span>
+                                <span>Nuclear Density</span>
+                                <span>TexDOT Standards</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Document Pipeline -->
+                    <div class="project-card glass-card" data-category="automation">
+                        <div class="project-img-placeholder dark-bg">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="proj-icon"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                            <span class="proj-category-label">AI Automation</span>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Zapier Document Pipeline</h3>
+                            <p class="project-desc">Created a low-code automation pipeline linking database spreadsheets with Slack, email, and Google Drive to dispatch laboratory results instantly to project stakeholders.</p>
+                            <div class="project-tech">
+                                <span>Zapier</span>
+                                <span>Webhooks</span>
+                                <span>Google Workspace</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Utilities Extension -->
+                    <div class="project-card glass-card" data-category="engineering">
+                        <div class="project-img-placeholder">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="proj-icon"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span class="proj-category-label">Quality Control</span>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Baytown Utility Extension</h3>
+                            <p class="project-desc">Coordinated pipeline bedding inspections, trench backfill density evaluations, and structural concrete quality control reports for underground pipeline assets.</p>
+                            <div class="project-tech">
+                                <span>Trench Testing</span>
+                                <span>Aggregates Inspection</span>
+                                <span>Field Logging</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6: Log Automator -->
+                    <div class="project-card glass-card" data-category="automation">
+                        <div class="project-img-placeholder dark-bg">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="proj-icon"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                            <span class="proj-category-label">AI Automation</span>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Excel VBA Material Log Automator</h3>
+                            <p class="project-desc">Programmed custom VBA Macros that validate soil compaction data inputs, highlight outliers, and format laboratory logs into client-ready PDF reports.</p>
+                            <div class="project-tech">
+                                <span>VBA / Excel</span>
+                                <span>Macro Automation</span>
+                                <span>Data Cleansing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Certifications &amp; Licenses</h2>
+                    <div class="section-bar"></div>
+                </div>
+
+                <div class="certifications-grid">
+                    <!-- Cert 1 -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 11 2 2 4-4"/></svg>
+                        </div>
+                        <div class="cert-info">
+                            <h4>ACI Concrete Field Testing Technician - Grade I</h4>
+                            <p class="cert-org">American Concrete Institute</p>
+                            <span class="cert-id">Certification ID: CP-19 &amp; Field Specialist</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 2 -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 11 2 2 4-4"/></svg>
+                        </div>
+                        <div class="cert-info">
+                            <h4>TexDOT SB101 &amp; SB102 Certification</h4>
+                            <p class="cert-org">Texas Department of Transportation</p>
+                            <span class="cert-id">Specialty: Asphalt &amp; Field Soil Compaction</span>
+                        </div>
+                    </div>
+
+                    <!-- Cert 3 -->
+                    <div class="cert-card glass-card">
+                        <div class="cert-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 11 2 2 4-4"/></svg>
+                        </div>
+                        <div class="cert-info">
+                            <h4>OSHA 10-Hour Construction Safety</h4>
+                            <p class="cert-org">Occupational Safety and Health Administration</p>
+                            <span class="cert-id">Focus: Job Site Hazard Assessment &amp; Safety Protocols</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-bar"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Info -->
+                    <div class="contact-info-container">
+                        <h3>Connect for Projects</h3>
+                        <p class="contact-info-desc">Interested in collaborating on infrastructure quality control, automated compliance workflows, or talking about the Handshake AI project? Reach out below.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-detail-item">
+                                <div class="detail-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                                </div>
+                                <div class="detail-text">
+                                    <span class="detail-label">Email Me</span>
+                                    <a href="mailto:me.Prabhat2017@gmail.com" class="detail-val">me.Prabhat2017@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail-item">
+                                <div class="detail-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                </div>
+                                <div class="detail-text">
+                                    <span class="detail-label">Call Me</span>
+                                    <a href="tel:+14847444809" class="detail-val">+1 (484) 744-4809</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <div class="detail-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                                </div>
+                                <div class="detail-text">
+                                    <span class="detail-label">Location</span>
+                                    <span class="detail-val">Houston, Texas, USA</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-socials">
+                            <a href="https://linkedin.com" target="_blank" class="social-btn" aria-label="LinkedIn" title="LinkedIn Profile">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Form -->
+                    <div class="contact-form-container glass-card">
+                        <form action="https://formsubmit.co/ajax/me.Prabhat2017@gmail.com" method="POST" id="contact-form">
+                            <!-- FormSubmit configurations -->
+                            <input type="hidden" name="_subject" value="New Portfolio Contact Message!">
+                            <input type="hidden" name="_template" value="table">
+                            
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" name="name" id="name" required placeholder="Enter your name">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" name="email" id="email" required placeholder="Enter your email">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea name="message" id="message" rows="5" required placeholder="Write your message here..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary form-submit-btn">
+                                <span>Send Message</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" x2="11" y1="2" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                            </button>
+                        </form>
+                        
+                        <div class="form-success-overlay" id="form-success">
+                            <div class="success-content">
+                                <div class="success-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                                </div>
+                                <h3>Message Sent!</h3>
+                                <p>Thank you. Your message has been sent successfully. I will get back to you shortly.</p>
+                                <button class="btn btn-secondary success-close-btn" id="success-close">Send Another</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Prabhat Singh. All rights reserved.</p>
+            <p>Combining Engineering and AI Workflows.</p>
+        </div>
+    </footer>
+
+    <!-- Script JS -->
+    <script src="script.js"></script>
+</body>
+</html>
